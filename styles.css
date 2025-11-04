@@ -1,0 +1,27 @@
+/* Basic body styles */
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar customization */
+.navbar {
+  border-radius: 0;
+  margin-bottom: 0;
+}
+
+/* Mobile dropdown menu background */
+#nav-list {
+  background-color: #f8f8f8;
+}
+
+/* Tall section styling */
+.tall-section {
+  background-color: #e6f0ff;
+  height: 1000px;
+  padding: 20px;
+  border-top: 2px solid #ccc;
+}
+
+.tall-section p {
+  font-size: 16px;
+}
